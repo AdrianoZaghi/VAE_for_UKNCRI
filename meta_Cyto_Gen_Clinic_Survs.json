@@ -1,0 +1,3074 @@
+{
+  "id": "meta_for_Cyto_Gen_Clinic_Survs",
+  "title": "Metadata for Cyto_Gen_Clinic_Survs cohort",
+  "description": "Auto-generated metadata file matching meta_X_train_80 structure",
+  "version": "1.0.0",
+  "schema_version": "schema_version_v1",
+  "issued": "2026-06-11",
+  "publisher": {
+    "name": "Adriano Zaghi",
+    "mbox": "zaghiadriano2@gmail.com"
+  },
+  "variables": [
+    {
+      "name": "Patient_ID",
+      "type": "string",
+      "description": "Identifier",
+      "analysis_domain": "id",
+      "missing_rate": 0.0,
+      "imputation": "none",
+      "sensitivity": "low"
+    },
+    {
+      "name": "ASXL1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "ASXL2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "ASXL3",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "ATRX",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "BAGE3",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "BCOR",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "BRAF",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CBFB",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CBL",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CDKN2A",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CEBPA_bi",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CEBPA_mono",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CNTN5",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CREBBP",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CSF1R",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CSF3R",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CTCF",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CUL2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CUX1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "DNMT3A",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "EED",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "ETV6",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "EZH2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "FBXW7",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "ITD",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "FLT3_TKD",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "FLT3_other",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "GATA1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "GATA2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "GNAS",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "GNB1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "IDH1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "IDH2_p.R140",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "IDH2_p.R172",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "JAK2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "JAK3",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "KANSL1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "KDM6A",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "KIT",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "KMT2C",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "KMT2D",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "KMT2E",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "KRAS",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "LUC7L2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "MED12",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "MLL",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "MPL",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "MYC",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NF1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NFE2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NOTCH1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NPM1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NRAS_other",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NRAS_p.G12_13",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NRAS_p.Q61_62",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "PDS5B",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "PHF6",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "PPFIA2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "PRPF8",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "PTEN",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "PTPN11",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "PTPRF",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "PTPRT",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "RAD21",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "RIT1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "RUNX1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "S100B",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SETBP1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SF1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SF3B1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SMC1A",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SMC3",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SMG1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SPP1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SRSF2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "STAG2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "STAT5B",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "SUZ12",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "TET2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "TP53",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "U2AF1_p.S34",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "U2AF1_p.Q157",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "WT1",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "ZRSR2",
+      "type": "categorical",
+      "description": "Genomic mutation indicator",
+      "analysis_domain": "genomic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "add_8",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "add_11",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "add_13",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "add_21",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "add_22",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_20",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_3",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_5",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_7",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_9",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_12",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_13",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_16",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "del_18",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "minusy",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_v_11",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_10_21",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_12_13",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_12_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_12_22",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_13_19",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_15_16",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_15_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_16_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_16_21",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_17_19",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_17_21",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_12",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_14",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_16",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_19",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_3",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_4",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_5",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_1_6",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_2_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_2_3",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_2_5",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_2_7",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_2_9",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_3_16",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_3_21",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_3_5",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_3_7",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_3_9",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_4_12",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_4_21",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_4_9",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_5_12",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_5_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_5_9",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_6_9",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_7_16",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_7_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_7_8",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_8_10",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_8_13",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_8_16",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_8_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_8_21",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_9_11",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_9_13",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_9_17",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "t_9_22",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "complex",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "others_transloc",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "inv_3",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "inv_16",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "ahd",
+      "type": "categorical",
+      "description": "Cytogenetic indicator",
+      "analysis_domain": "cytogenetic",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "perf_status",
+      "type": "categorical",
+      "description": "Got no idea",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "bm_blasts",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 1.5,
+      "max": 100.0,
+      "mean": 58.56119944857207,
+      "median": 58.7450018928678,
+      "std": 27.197762901664653
+    },
+    {
+      "name": "secondary",
+      "type": "categorical",
+      "description": "Got no idea",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "wbc",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 0.7,
+      "max": 335.0,
+      "mean": 41.18,
+      "median": 20.8,
+      "std": 52.01582932146713
+    },
+    {
+      "name": "hb",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 0.7999997,
+      "max": 99.0,
+      "mean": 9.4491973145,
+      "median": 9.0,
+      "std": 6.715078486127861
+    },
+    {
+      "name": "plt",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 4.0,
+      "max": 402.0,
+      "mean": 77.0724293119345,
+      "median": 61.5,
+      "std": 66.08502485569386
+    },
+    {
+      "name": "gender",
+      "type": "binary",
+      "description": "Gender/sex",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "male",
+        "1": "female"
+      },
+      "imputation": "mode",
+      "sensitivity": "medium"
+    },
+    {
+      "name": "age",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 16.8158795345654,
+      "max": 90.7652292950034,
+      "mean": 67.43325119780972,
+      "median": 69.33880903490754,
+      "std": 11.510425122831386
+    },
+    {
+      "name": "eln_2017_favorable",
+      "type": "categorical",
+      "description": "ENL 2017 favorable risk group indicator",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "eln_2017_intermediate",
+      "type": "categorical",
+      "description": "ENL 2017 intermediate risk group indicator",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "eln_2017_adverse",
+      "type": "categorical",
+      "description": "ENL 2017 adverse risk group indicator",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "molecular_classification",
+      "type": "categorical",
+      "description": "Auto-inferred variable",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "imputation": "mode",
+      "sensitivity": "medium"
+    },
+    {
+      "name": "NEW_favorable",
+      "type": "categorical",
+      "description": "NEW favorable risk group indicator",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NEW_intermediate",
+      "type": "categorical",
+      "description": "NEW intermediate risk group indicator",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "NEW_adverse",
+      "type": "categorical",
+      "description": "NEW adverse risk group indicator",
+      "analysis_domain": "clinical",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CR_stat",
+      "type": "categorical",
+      "description": "Complete remission censuring variable",
+      "analysis_domain": "censuring_not_used_now",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "CR",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "time_interval_not_used_now",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 999,
+      "max": 999,
+      "mean": 999,
+      "median": 999,
+      "std": 999
+    },
+    {
+      "name": "Relapse_stat",
+      "type": "categorical",
+      "description": "Relapse censuring variable",
+      "analysis_domain": "censuring_not_used_now",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "Relapse",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "time_interval_not_used_now",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 999,
+      "max": 999,
+      "mean": 999,
+      "median": 999,
+      "std": 999
+    },
+    {
+      "name": "OS",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "time_interval",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 999,
+      "max": 999,
+      "mean": 999,
+      "median": 999,
+      "std": 999
+    },
+    {
+      "name": "OS_stat",
+      "type": "categorical",
+      "description": "Overall survival censuring variable",
+      "analysis_domain": "censuring",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes" 
+      }
+    },
+    {
+      "name": "Death_in_CR",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "time_interval_not_used_now",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 999,
+      "max": 999,
+      "mean": 999,
+      "median": 999,
+      "std": 999
+    },
+    {
+      "name": "Death_in_CR_stat",
+      "type": "categorical",
+      "description": "Complete remission censuring variable",
+      "analysis_domain": "censuring_not_used_now",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "Death_in_Relapse",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "time_interval_not_used_now",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 999,
+      "max": 999,
+      "mean": 999,
+      "median": 999,
+      "std": 999
+    },
+    {
+      "name": "Death_in_Relapse_stat",
+      "type": "categorical",
+      "description": "Complete remission censuring variable",
+      "analysis_domain": "censuring_not_used_now",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    },
+    {
+      "name": "Death_without",
+      "type": "numeric",
+      "description": "Clinical / outcome variable",
+      "analysis_domain": "time_interval_not_used_now",
+      "missing_rate": 0.0,
+      "imputation": "median",
+      "sensitivity": "medium",
+      "min": 999,
+      "max": 999,
+      "mean": 999,
+      "median": 999,
+      "std": 999
+    },
+    {
+      "name": "Death_without_stat",
+      "type": "categorical",
+      "description": "Death without remissioin censuring variable",
+      "analysis_domain": "censuring_not_used_now",
+      "missing_rate": 0.0,
+      "categories": [
+        "0",
+        "1"
+      ],
+      "mapping": {
+        "0": "No",
+        "1": "Yes"
+      },
+      "imputation": "mode",
+      "sensitivity": "high"
+    }
+  ]
+}
