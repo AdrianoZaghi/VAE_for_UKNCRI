@@ -1,4 +1,4 @@
-### Supplementary Figures [6–16]. State-occupation probabilities, real versus synthetic data
+### Supplementary Figures [7–17]. State-occupation probabilities, real versus synthetic data
 
 One figure is provided for the whole dataset and one for each cluster.
 
@@ -23,7 +23,7 @@ Curves are shown up to the maximum follow-up of each dataset.
 
 ---
 
-### Supplementary Figure [17–27]. Distribution of follow-up, real versus synthetic data
+### Supplementary Figure [18–28]. Distribution of follow-up, real versus synthetic data
 
 One figure is provided for the whole dataset and one for each cluster.
 

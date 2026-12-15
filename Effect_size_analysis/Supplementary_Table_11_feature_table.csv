@@ -1,0 +1,155 @@
+Group;Alteration;Type;Real carriers (N = 2,017);Real %;Synthetic %, mean of 10 VAEs;Synthetic %, min;Synthetic %, max;Difference pp, mean;Difference pp, min;Difference pp, max;Synthetic carriers per VAE, range;VAEs generating it (of 10)
+More than five real carriers;NPM1;Mutation;646;32.03;30.68;29.71;31.76;-1.34;-2.32;-0.27;598–638;10
+More than five real carriers;DNMT3A;Mutation;553;27.42;26.83;22.4;29.29;-0.58;-5.01;1.87;451–589;10
+More than five real carriers;ITD;Mutation;424;21.02;19.89;17.69;23.05;-1.13;-3.33;2.03;356–464;10
+More than five real carriers;TET2;Mutation;373;18.49;17.31;16.19;20.12;-1.18;-2.3;1.63;326–404;10
+More than five real carriers;RUNX1;Mutation;295;14.63;13.02;11.57;15.3;-1.6;-3.05;0.67;232–308;10
+More than five real carriers;SRSF2;Mutation;290;14.38;13.82;12.28;16.05;-0.55;-2.1;1.68;247–323;10
+More than five real carriers;NRAS_p.G12_13;Mutation;241;11.95;10.07;7.57;12.28;-1.88;-4.37;0.33;152–247;10
+More than five real carriers;IDH2_p.R140;Mutation;234;11.6;11.19;10.06;12.55;-0.41;-1.54;0.95;202–252;10
+More than five real carriers;complex;Cytogenetic abnormality;212;10.51;10.24;9.29;11.23;-0.27;-1.22;0.72;187–225;10
+More than five real carriers;add_8;Cytogenetic abnormality;202;10.01;9.09;8.01;10.63;-0.92;-2.01;0.62;161–214;10
+More than five real carriers;FLT3_TKD;Mutation;186;9.22;8.39;6.88;10.49;-0.83;-2.34;1.27;138–211;10
+More than five real carriers;del_7;Cytogenetic abnormality;171;8.48;8.67;7.42;10.43;0.19;-1.05;1.95;149–210;10
+More than five real carriers;PTPN11;Mutation;165;8.18;7.2;6.21;8.73;-0.98;-1.97;0.55;125–175;10
+More than five real carriers;TP53;Mutation;163;8.08;7.83;6.98;9.05;-0.25;-1.1;0.96;140–182;10
+More than five real carriers;ASXL1;Mutation;161;7.98;7.47;5.49;9.74;-0.51;-2.5;1.76;110–196;10
+More than five real carriers;del_5;Cytogenetic abnormality;142;7.04;6.59;5.56;7.78;-0.45;-1.48;0.74;112–156;10
+More than five real carriers;IDH1;Mutation;134;6.64;6.11;4.69;8.11;-0.53;-1.96;1.46;94–163;10
+More than five real carriers;WT1;Mutation;128;6.35;5.47;4.42;6.76;-0.88;-1.92;0.41;89–136;10
+More than five real carriers;STAG2;Mutation;125;6.2;5.34;4.32;6.25;-0.85;-1.88;0.05;87–125;10
+More than five real carriers;MLL;Mutation;116;5.75;5.41;4.17;7.09;-0.34;-1.58;1.33;84–142;10
+More than five real carriers;KRAS;Mutation;110;5.45;4.08;3.19;5.19;-1.38;-2.27;-0.26;64–104;10
+More than five real carriers;CEBPA_mono;Mutation;104;5.16;4.34;3.09;5.64;-0.81;-2.06;0.48;62–113;10
+More than five real carriers;BCOR;Mutation;93;4.61;3.94;2.39;5.18;-0.67;-2.22;0.57;48–104;10
+More than five real carriers;t_8_21;Cytogenetic abnormality;93;4.61;4.05;3.13;5.53;-0.56;-1.48;0.92;63–111;10
+More than five real carriers;FLT3_other;Mutation;89;4.41;3.83;2.24;4.5;-0.58;-2.17;0.09;45–90;10
+More than five real carriers;inv_16;Cytogenetic abnormality;87;4.31;3.63;3.14;4.17;-0.68;-1.17;-0.14;63–84;10
+More than five real carriers;KIT;Mutation;82;4.07;3.66;3.08;4.49;-0.41;-0.99;0.43;62–90;10
+More than five real carriers;EZH2;Mutation;79;3.92;3.74;3.09;4.29;-0.17;-0.82;0.37;62–86;10
+More than five real carriers;NRAS_p.Q61_62;Mutation;79;3.92;2.93;1.95;3.59;-0.99;-1.97;-0.33;39–72;10
+More than five real carriers;RAD21;Mutation;79;3.92;3.01;1.74;4.42;-0.91;-2.17;0.5;35–89;10
+More than five real carriers;GATA2;Mutation;78;3.87;3.2;2.09;3.84;-0.67;-1.77;-0.02;42–77;10
+More than five real carriers;add_11;Cytogenetic abnormality;78;3.87;3.64;2.09;5.14;-0.23;-1.78;1.27;42–103;10
+More than five real carriers;add_21;Cytogenetic abnormality;74;3.67;3.04;2.45;4.52;-0.63;-1.22;0.85;49–91;10
+More than five real carriers;del_17;Cytogenetic abnormality;71;3.52;2.97;2.04;3.69;-0.55;-1.48;0.17;41–74;10
+More than five real carriers;minusy;Cytogenetic abnormality;71;3.52;3.11;2.34;3.58;-0.41;-1.18;0.06;47–72;10
+More than five real carriers;NF1;Mutation;69;3.42;2.87;2.44;4.04;-0.55;-0.98;0.62;49–81;10
+More than five real carriers;U2AF1_p.S34;Mutation;63;3.12;2.82;2.49;3.39;-0.3;-0.64;0.27;50–68;10
+More than five real carriers;PHF6;Mutation;61;3.02;2.7;1.89;3.23;-0.32;-1.14;0.21;38–65;10
+More than five real carriers;del_9;Cytogenetic abnormality;61;3.02;2.65;2.09;3.44;-0.37;-0.93;0.42;42–69;10
+More than five real carriers;t_v_11;Cytogenetic abnormality;61;3.02;2.67;2.04;3.34;-0.36;-0.99;0.31;41–67;10
+More than five real carriers;SF3B1;Mutation;59;2.93;2.73;1.95;3.54;-0.2;-0.98;0.62;39–71;10
+More than five real carriers;IDH2_p.R172;Mutation;57;2.83;2.59;1.89;3.33;-0.24;-0.93;0.5;38–67;10
+More than five real carriers;add_22;Cytogenetic abnormality;56;2.78;2.41;1.64;2.94;-0.36;-1.13;0.16;33–59;10
+More than five real carriers;SMC1A;Mutation;54;2.68;2.35;1.74;3.04;-0.33;-0.94;0.36;35–61;10
+More than five real carriers;del_20;Cytogenetic abnormality;53;2.63;2.29;1.34;3.09;-0.34;-1.29;0.46;27–62;10
+More than five real carriers;del_12;Cytogenetic abnormality;53;2.63;2.05;1.3;2.74;-0.58;-1.33;0.11;26–55;10
+More than five real carriers;del_18;Cytogenetic abnormality;51;2.53;2.08;1.49;2.45;-0.45;-1.04;-0.08;30–49;10
+More than five real carriers;CEBPA_bi;Mutation;50;2.48;2.01;1.1;2.69;-0.47;-1.38;0.21;22–54;10
+More than five real carriers;others_transloc;Cytogenetic abnormality;47;2.33;2.19;1.4;3.23;-0.14;-0.94;0.9;28–65;10
+More than five real carriers;del_16;Cytogenetic abnormality;46;2.28;1.85;1.24;2.54;-0.43;-1.04;0.26;25–51;10
+More than five real carriers;SMC3;Mutation;44;2.18;1.9;1.54;2.5;-0.28;-0.64;0.31;31–50;10
+More than five real carriers;add_13;Cytogenetic abnormality;44;2.18;1.83;1.3;2.34;-0.35;-0.88;0.15;26–47;10
+More than five real carriers;del_3;Cytogenetic abnormality;44;2.18;1.88;1.25;2.39;-0.3;-0.93;0.2;25–48;10
+More than five real carriers;CBL;Mutation;42;2.08;1.7;1.04;2.14;-0.38;-1.04;0.05;21–43;10
+More than five real carriers;MYC;Mutation;41;2.03;1.77;1.05;2.8;-0.26;-0.99;0.77;21–56;10
+More than five real carriers;del_13;Cytogenetic abnormality;40;1.98;1.68;1.19;2.73;-0.31;-0.79;0.75;24–55;10
+More than five real carriers;SETBP1;Mutation;39;1.93;1.68;1.29;1.99;-0.25;-0.64;0.06;26–40;10
+More than five real carriers;ASXL2;Mutation;35;1.74;1.39;0.8;1.94;-0.34;-0.94;0.2;16–39;10
+More than five real carriers;JAK2;Mutation;35;1.74;1.41;0.75;1.84;-0.32;-0.99;0.1;15–37;10
+More than five real carriers;U2AF1_p.Q157;Mutation;33;1.64;1.33;0.5;1.94;-0.3;-1.14;0.31;10–39;10
+More than five real carriers;RIT1;Mutation;30;1.49;1.25;0.75;1.74;-0.24;-0.74;0.25;15–35;10
+More than five real carriers;ETV6;Mutation;29;1.44;1.25;0.5;1.74;-0.18;-0.94;0.3;10–35;10
+More than five real carriers;FBXW7;Mutation;29;1.44;1.14;0.7;1.64;-0.3;-0.74;0.2;14–33;10
+More than five real carriers;t_9_11;Cytogenetic abnormality;29;1.44;1.14;0.75;1.59;-0.3;-0.69;0.15;15–32;10
+More than five real carriers;CSF3R;Mutation;28;1.39;1.01;0.5;1.55;-0.38;-0.89;0.16;10–31;10
+More than five real carriers;CUX1;Mutation;27;1.34;0.96;0.45;1.55;-0.38;-0.89;0.21;9–31;10
+More than five real carriers;ZRSR2;Mutation;20;0.99;0.78;0.55;1.14;-0.21;-0.44;0.15;11–23;10
+More than five real carriers;inv_3;Cytogenetic abnormality;20;0.99;1.0;0.7;1.15;0.01;-0.3;0.16;14–23;10
+More than five real carriers;t_15_17;Cytogenetic abnormality;19;0.94;0.9;0.4;1.99;-0.04;-0.54;1.05;8–40;10
+More than five real carriers;KMT2D;Mutation;18;0.89;0.91;0.55;1.99;0.02;-0.35;1.1;11–40;10
+More than five real carriers;CTCF;Mutation;17;0.84;0.59;0.35;0.8;-0.25;-0.49;-0.05;7–16;10
+More than five real carriers;KANSL1;Mutation;15;0.74;0.41;0.2;0.65;-0.34;-0.54;-0.1;4–13;10
+More than five real carriers;MED12;Mutation;15;0.74;0.62;0.4;0.99;-0.12;-0.34;0.25;8–20;10
+More than five real carriers;MPL;Mutation;15;0.74;0.73;0.1;1.1;-0.01;-0.64;0.36;2–22;10
+More than five real carriers;PRPF8;Mutation;15;0.74;0.55;0.35;0.65;-0.19;-0.4;-0.1;7–13;10
+More than five real carriers;t_6_9;Cytogenetic abnormality;15;0.74;0.68;0.5;0.9;-0.07;-0.25;0.16;10–18;10
+More than five real carriers;KDM6A;Mutation;14;0.69;0.49;0.3;0.75;-0.2;-0.4;0.05;6–15;10
+More than five real carriers;KMT2E;Mutation;14;0.69;0.62;0.4;1.04;-0.08;-0.3;0.35;8–21;10
+More than five real carriers;NOTCH1;Mutation;12;0.59;0.53;0.3;0.85;-0.07;-0.3;0.25;6–17;10
+More than five real carriers;BAGE3;Mutation;11;0.55;0.51;0.2;0.79;-0.03;-0.35;0.25;4–16;10
+More than five real carriers;KMT2C;Mutation;11;0.55;0.51;0.2;0.79;-0.04;-0.35;0.25;4–16;10
+More than five real carriers;JAK3;Mutation;10;0.5;0.42;0.15;0.7;-0.08;-0.35;0.2;3–14;10
+More than five real carriers;ATRX;Mutation;9;0.45;0.35;0.2;0.6;-0.09;-0.25;0.15;4–12;10
+More than five real carriers;GATA1;Mutation;9;0.45;0.44;0.15;0.65;-0.01;-0.3;0.2;3–13;10
+More than five real carriers;NFE2;Mutation;9;0.45;0.38;0.15;0.65;-0.06;-0.3;0.2;3–13;10
+More than five real carriers;BRAF;Mutation;8;0.4;0.35;0.15;0.65;-0.05;-0.25;0.25;3–13;10
+More than five real carriers;LUC7L2;Mutation;8;0.4;0.22;0.15;0.4;-0.17;-0.25;0.0;3–8;10
+More than five real carriers;t_9_22;Cytogenetic abnormality;8;0.4;0.26;0.1;0.45;-0.13;-0.3;0.05;2–9;10
+More than five real carriers;GNAS;Mutation;7;0.35;0.23;0.05;0.5;-0.11;-0.3;0.15;1–10;10
+More than five real carriers;CREBBP;Mutation;6;0.3;0.19;0.05;0.35;-0.11;-0.25;0.05;1–7;10
+More than five real carriers;EED;Mutation;6;0.3;0.2;0.05;0.4;-0.09;-0.25;0.1;1–8;10
+More than five real carriers;NRAS_other;Mutation;6;0.3;0.25;0.05;0.5;-0.05;-0.25;0.2;1–10;10
+More than five real carriers;SUZ12;Mutation;6;0.3;0.19;0.1;0.3;-0.1;-0.2;0.0;2–6;10
+More than five real carriers;t_12_22;Cytogenetic abnormality;6;0.3;0.21;0.1;0.35;-0.08;-0.2;0.05;2–7;10
+Five or fewer real carriers;SF1;Mutation;5;0.25;0.17;0.05;0.35;-0.08;-0.2;0.1;1–7;10
+Five or fewer real carriers;STAT5B;Mutation;5;0.25;0.19;0.0;0.45;-0.06;-0.25;0.2;0–9;9
+Five or fewer real carriers;t_16_17;Cytogenetic abnormality;5;0.25;0.19;0.1;0.25;-0.06;-0.15;0.0;2–5;10
+Five or fewer real carriers;CBFB;Mutation;4;0.2;0.12;0.0;0.3;-0.08;-0.2;0.1;0–6;9
+Five or fewer real carriers;GNB1;Mutation;4;0.2;0.24;0.1;0.45;0.04;-0.1;0.25;2–9;10
+Five or fewer real carriers;t_1_16;Cytogenetic abnormality;4;0.2;0.18;0.0;0.35;-0.01;-0.2;0.15;0–7;9
+Five or fewer real carriers;t_1_4;Cytogenetic abnormality;4;0.2;0.2;0.1;0.45;0.0;-0.1;0.25;2–9;10
+Five or fewer real carriers;t_3_16;Cytogenetic abnormality;4;0.2;0.18;0.0;0.35;-0.02;-0.2;0.15;0–7;9
+Five or fewer real carriers;t_3_21;Cytogenetic abnormality;4;0.2;0.22;0.0;0.45;0.02;-0.2;0.25;0–9;9
+Five or fewer real carriers;t_8_17;Cytogenetic abnormality;4;0.2;0.12;0.0;0.25;-0.08;-0.2;0.05;0–5;9
+Five or fewer real carriers;CDKN2A;Mutation;3;0.15;0.14;0.05;0.3;-0.0;-0.1;0.15;1–6;10
+Five or fewer real carriers;SMG1;Mutation;3;0.15;0.16;0.0;0.5;0.02;-0.15;0.35;0–10;9
+Five or fewer real carriers;t_12_17;Cytogenetic abnormality;3;0.15;0.17;0.0;0.25;0.03;-0.15;0.1;0–5;9
+Five or fewer real carriers;t_17_19;Cytogenetic abnormality;3;0.15;0.11;0.05;0.3;-0.03;-0.1;0.15;1–6;10
+Five or fewer real carriers;t_17_21;Cytogenetic abnormality;3;0.15;0.12;0.0;0.5;-0.03;-0.15;0.35;0–10;7
+Five or fewer real carriers;t_1_3;Cytogenetic abnormality;3;0.15;0.12;0.05;0.3;-0.02;-0.1;0.15;1–6;10
+Five or fewer real carriers;t_2_17;Cytogenetic abnormality;3;0.15;0.18;0.0;0.4;0.03;-0.15;0.25;0–8;9
+Five or fewer real carriers;t_4_12;Cytogenetic abnormality;3;0.15;0.16;0.05;0.35;0.02;-0.1;0.2;1–7;10
+Five or fewer real carriers;t_7_17;Cytogenetic abnormality;3;0.15;0.14;0.05;0.3;-0.0;-0.1;0.15;1–6;10
+Five or fewer real carriers;t_8_13;Cytogenetic abnormality;3;0.15;0.11;0.0;0.2;-0.04;-0.15;0.05;0–4;9
+Five or fewer real carriers;t_8_16;Cytogenetic abnormality;3;0.15;0.14;0.05;0.3;-0.01;-0.1;0.15;1–6;10
+Five or fewer real carriers;ASXL3;Mutation;2;0.1;0.09;0.05;0.2;-0.01;-0.05;0.1;1–4;10
+Five or fewer real carriers;PDS5B;Mutation;2;0.1;0.03;0.0;0.1;-0.06;-0.1;0.0;0–2;5
+Five or fewer real carriers;PPFIA2;Mutation;2;0.1;0.06;0.0;0.15;-0.03;-0.1;0.05;0–3;7
+Five or fewer real carriers;PTPRF;Mutation;2;0.1;0.07;0.0;0.15;-0.03;-0.1;0.05;0–3;7
+Five or fewer real carriers;t_10_21;Cytogenetic abnormality;2;0.1;0.07;0.0;0.2;-0.03;-0.1;0.1;0–4;8
+Five or fewer real carriers;t_12_13;Cytogenetic abnormality;2;0.1;0.09;0.0;0.15;-0.01;-0.1;0.05;0–3;9
+Five or fewer real carriers;t_13_19;Cytogenetic abnormality;2;0.1;0.06;0.0;0.2;-0.03;-0.1;0.1;0–4;8
+Five or fewer real carriers;t_15_16;Cytogenetic abnormality;2;0.1;0.08;0.05;0.15;-0.02;-0.05;0.05;1–3;10
+Five or fewer real carriers;t_16_21;Cytogenetic abnormality;2;0.1;0.09;0.0;0.3;-0.0;-0.1;0.2;0–6;9
+Five or fewer real carriers;t_1_12;Cytogenetic abnormality;2;0.1;0.05;0.0;0.15;-0.04;-0.1;0.05;0–3;7
+Five or fewer real carriers;t_1_14;Cytogenetic abnormality;2;0.1;0.11;0.0;0.35;0.02;-0.1;0.25;0–7;9
+Five or fewer real carriers;t_1_17;Cytogenetic abnormality;2;0.1;0.09;0.0;0.2;-0.01;-0.1;0.1;0–4;9
+Five or fewer real carriers;t_1_19;Cytogenetic abnormality;2;0.1;0.05;0.0;0.35;-0.04;-0.1;0.25;0–7;4
+Five or fewer real carriers;t_1_5;Cytogenetic abnormality;2;0.1;0.06;0.0;0.15;-0.04;-0.1;0.05;0–3;7
+Five or fewer real carriers;t_1_6;Cytogenetic abnormality;2;0.1;0.13;0.0;0.35;0.03;-0.1;0.25;0–7;8
+Five or fewer real carriers;t_2_3;Cytogenetic abnormality;2;0.1;0.11;0.0;0.2;0.02;-0.1;0.1;0–4;9
+Five or fewer real carriers;t_2_7;Cytogenetic abnormality;2;0.1;0.06;0.0;0.15;-0.04;-0.1;0.05;0–3;7
+Five or fewer real carriers;t_3_5;Cytogenetic abnormality;2;0.1;0.13;0.0;0.25;0.03;-0.1;0.15;0–5;9
+Five or fewer real carriers;t_3_7;Cytogenetic abnormality;2;0.1;0.07;0.0;0.15;-0.02;-0.1;0.05;0–3;9
+Five or fewer real carriers;t_3_9;Cytogenetic abnormality;2;0.1;0.09;0.0;0.3;-0.0;-0.1;0.2;0–6;9
+Five or fewer real carriers;t_4_21;Cytogenetic abnormality;2;0.1;0.08;0.0;0.2;-0.01;-0.1;0.1;0–4;9
+Five or fewer real carriers;t_4_9;Cytogenetic abnormality;2;0.1;0.1;0.0;0.25;0.0;-0.1;0.15;0–5;7
+Five or fewer real carriers;t_5_12;Cytogenetic abnormality;2;0.1;0.09;0.0;0.2;-0.01;-0.1;0.1;0–4;7
+Five or fewer real carriers;t_5_9;Cytogenetic abnormality;2;0.1;0.05;0.0;0.15;-0.04;-0.1;0.05;0–3;8
+Five or fewer real carriers;t_7_16;Cytogenetic abnormality;2;0.1;0.07;0.0;0.1;-0.03;-0.1;0.0;0–2;9
+Five or fewer real carriers;t_7_8;Cytogenetic abnormality;2;0.1;0.06;0.0;0.15;-0.03;-0.1;0.05;0–3;7
+Five or fewer real carriers;t_8_10;Cytogenetic abnormality;2;0.1;0.07;0.0;0.2;-0.02;-0.1;0.1;0–4;8
+Five or fewer real carriers;t_9_13;Cytogenetic abnormality;2;0.1;0.07;0.0;0.15;-0.03;-0.1;0.05;0–3;9
+Five or fewer real carriers;CNTN5;Mutation;1;0.05;0.06;0.0;0.15;0.01;-0.05;0.1;0–3;6
+Five or fewer real carriers;CSF1R;Mutation;1;0.05;0.04;0.0;0.1;-0.0;-0.05;0.05;0–2;6
+Five or fewer real carriers;CUL2;Mutation;1;0.05;0.04;0.0;0.1;-0.0;-0.05;0.05;0–2;7
+Five or fewer real carriers;PTEN;Mutation;1;0.05;0.02;0.0;0.1;-0.02;-0.05;0.05;0–2;4
+Five or fewer real carriers;PTPRT;Mutation;1;0.05;0.03;0.0;0.15;-0.02;-0.05;0.1;0–3;3
+Five or fewer real carriers;S100B;Mutation;1;0.05;0.03;0.0;0.1;-0.02;-0.05;0.05;0–2;5
+Five or fewer real carriers;SPP1;Mutation;1;0.05;0.03;0.0;0.1;-0.02;-0.05;0.05;0–2;5
+Five or fewer real carriers;t_2_5;Cytogenetic abnormality;1;0.05;0.05;0.0;0.2;0.0;-0.05;0.15;0–4;6
+Five or fewer real carriers;t_2_9;Cytogenetic abnormality;1;0.05;0.02;0.0;0.1;-0.02;-0.05;0.05;0–2;4
+Five or fewer real carriers;t_5_17;Cytogenetic abnormality;1;0.05;0.04;0.0;0.1;-0.01;-0.05;0.05;0–2;5
+Five or fewer real carriers;t_9_17;Cytogenetic abnormality;1;0.05;0.0;0.0;0.0;-0.05;-0.05;-0.05;0–0;0
