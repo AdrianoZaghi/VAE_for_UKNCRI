@@ -2,6 +2,24 @@
 import pandas as pd
 import numpy as np
 
+"""
+Encode_decode_STE.py
+====================
+Conversion of multistate survival trajectories between two formats.
+
+  - normal format: one time column and one status column (X_stat) per event;
+  - long form: one row per patient with successive Time_i / Arrival_state_i steps,
+    where Time_i is the time elapsed since the previous state and "Censured" acts as padding.
+
+Main functions:
+  - encode / encode_single_patient: normal -> long form (checks the transition matrix);
+  - decode / decode_single_patient: long form -> normal; trajectories incompatible
+    with the matrix are flagged as unrealistic and (by default) dropped;
+  - decode_dummies: rebuilds a categorical column from 0/1 dummies.
+
+When run as a script, it performs a round-trip test on Data/Real_Data/Cyto_Gen_Clinic_Survs.csv.
+"""
+
 def encode_single_patient(patient_surv_data, transition_matrix):
     states = list(transition_matrix.columns)
     time_col = list(transition_matrix.columns)[1:] #Escludo il primo stato
@@ -144,7 +162,7 @@ def decode_dummies(data, dummies_common_tag= "Arrival_state_0", separator_dummie
     _data[dummies_common_tag] = new_col
     return _data
 
-#CODICE UTILE PER TESTARE QUESTE FUNZIONI
+#CODE for testing the functions
 #%%
 if __name__ == "__main__":
     transition_matrix_example = [[0,1,0,1,0,0],

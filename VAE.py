@@ -7,8 +7,22 @@ import random
 import numpy as np
 import os
 import json
-import Encode_decode_loing_form as ed
+import Encode_decode_STE as ed
 # Esempio di utilizzo della funzione set_seed
+
+"""
+VAE.py
+======
+Variational Autoencoder for mixed tabular data (binary + positive real-valued).
+
+Contains:
+  - VAE: encoder and decoder with an optional additional hidden layer; binary columns
+    use a sigmoid output, real-valued ones a softplus (always positive). Includes
+    save_model / load_model and sample;
+  - TabularVAEDataset: dataset that separates binary and real-valued columns;
+  - vae_loss: BCE (binary) + MSE (real) + KL divergence;
+  - load_VAE_from_path: rebuilds a saved model from model_info.txt.
+"""
 
 def vae_loss(recon_bin, recon_real, x_bin, x_real, mu, logvar):
     bce = F.binary_cross_entropy(input=recon_bin, target=x_bin, reduction='sum')
@@ -36,31 +50,6 @@ def load_VAE_from_path(path):
                 real_col_names=info["real_col_names"])
     model.load_model(path)
     return model
-
-#def vae_loss_additives(recon_bin, recon_real, x_bin, x_real, mu, logvar, additional_term = 0, additional_scale = 0.1):
-#    """
-#    Calcola la loss per il VAE
-#    Args:
-#        recon_bin (tensor): Output per le colonne binarie
-#        recon_real (tensor): Output per le colonne real-valued
-#        x_bin (tensor): Input per le colonne binarie
-#        x_real (tensor): Input per le colonne real-valued
-#        mu (tensor): Media del latent space
-#        logvar (tensor): Log-varianza del latent space
-#    """
-#    bce = F.binary_cross_entropy(input=recon_bin, target=x_bin, reduction='sum')
-#        # Binary Cross Entropy per le colonne binarie
-#    mse = F.mse_loss(recon_real, x_real, reduction='sum')
-#        # Mean Squared Error per le colonne reali
-#    kld = -0.5 * torch.sum(1 + logvar - mu.pow(2) - logvar.exp())
-#        # Kullback-Leibler Divergence
-#        #   Measure the difference between two probability distributions in the latent space
-#    loss_base = bce + mse + kld
-#    loss = loss_base + additional_term * additional_scale * loss_base
-#    # loss_base:1 = additional_loss:additional_scale
-#    # total_loss = loss_base + additional_loss
-#    # total_loss = loss_base + additional_loss * additional_scale * normal_loss
-#    return loss, loss_base
 
 class TabularVAEDataset(Dataset):
     def __init__(self,
@@ -105,19 +94,11 @@ class TabularVAEDataset(Dataset):
             self.binary_data = self.data.astype('bool').values
 
     def __len__(self):
-        # Return the number of rows in the dataset
         return len(self.data)
 
     def __getitem__(self, idx):
-        # Return the sample at index `idx` as tensors
-        #QUESTO METODO HA VARI PROBLEMI:
-            #TRATTA TUTTI I DATI, ANCHE QUELLI BINARI, COME FLOAT32
         x_bin = torch.tensor(self.binary_data[idx], dtype=torch.float32)
         x_real = torch.tensor(self.real_data[idx], dtype=torch.float32)
-        #x_bin_bool = torch.tensor(self.binary_data[idx], dtype=torch.bool)
-            #A quanto pare non serve fare il cast a bool
-            #Linput layer comunque lo dovrebbe trasformare in float32
-            #Posso comunque calcolare al cross entropy con i floath32
         return x_bin, x_real
 
 class VAE(nn.Module):
