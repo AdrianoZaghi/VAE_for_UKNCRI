@@ -4,20 +4,15 @@ This repository contains the following supplementary tables of the paper **[pape
 
 | File | Table | Content |
 |---|---|---|
-| `Supplementary_Table_9_covariate_effects_per_transition.csv` | 9 | Effect of selected alterations on each transition of the multistate model, real vs synthetic |
-| `Supplementary_Table_11_feature_table.csv` | 11 | Prevalence of each binary variable in real vs synthetic data |
-| `Supplementary_Table_16_variable_cooccurrence_pairs.csv` | 16 | Co-occurrence (phi coefficient) of pairs of alterations, real vs synthetic (data of Supplementary Figure [Y]) |
-
-**Format notes**
-- Table 11 uses `;` as separator and a `.` decimal point. Tables 9 and 16 use `,`.
-- `pp` = percentage points. Differences are always synthetic minus real.
-- Alteration names differ between tables (e.g. `ITD` in Tables 11 and 16 corresponds to FLT3-ITD in Table 9, `del_5` to −5, `complex` to complex karyotype).
+| `Supplementary_Table_11_covariate_effects_per_transition.csv` | 11 | Effect of selected alterations on each transition of the multistate model, real vs synthetic |
+| `Supplementary_Table_14_feature_table.csv` | 14 | Prevalence of each binary variable in real vs synthetic data |
+| `Supplementary_Table_19_variable_cooccurrence_pairs.csv` | 19 | Co-occurrence (phi coefficient) of pairs of alterations, real vs synthetic (data of Supplementary Figure [29]) |
 
 ---
 
-## Supplementary Table 9: covariate effects per transition
+## Supplementary Table 11: covariate effects per transition
 
-File: `Supplementary_Table_9_covariate_effects_per_transition.csv` (35 rows: 5 transitions × 7 alterations).
+File: `Supplementary_Table_11_covariate_effects_per_transition.csv` (35 rows: 5 transitions × 7 alterations).
 
 | Column | Description |
 |---|---|
@@ -35,9 +30,9 @@ A denominator of 9 instead of 10 means that the HR could not be estimated in one
 
 ---
 
-## Supplementary Table 11: feature table
+## Supplementary Table 14: feature table
 
-File: `Supplementary_Table_11_feature_table.csv` (154 rows, one per binary variable). Separator: `;`.
+File: `Supplementary_Table_14_feature_table.csv` (154 rows, one per binary variable). Separator: `;`.
 
 | Column | Description |
 |---|---|
@@ -55,9 +50,9 @@ File: `Supplementary_Table_11_feature_table.csv` (154 rows, one per binary varia
 
 ---
 
-## Supplementary Table 16: variable co-occurrence pairs
+## Supplementary Table 19: variable co-occurrence pairs
 
-File: `Supplementary_Table_16_variable_cooccurrence_pairs.csv` (692 rows). The table lists the pairs of alterations with more than 5 real co-occurrences, and underlies Supplementary Figure [Y].
+File: `Supplementary_Table_19_variable_cooccurrence_pairs.csv` (692 rows). The table lists the pairs of alterations with more than 5 real co-occurrences, and underlies Supplementary Figure [Y].
 
 | Column | Description |
 |---|---|
